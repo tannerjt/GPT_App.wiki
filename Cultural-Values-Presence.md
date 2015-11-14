@@ -1,1 +1,1 @@
-Info
+This layer represents areas that have a presence of any cultural significant values of interest.  It was created using data from the Southeast Arch Center.
